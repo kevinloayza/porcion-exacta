@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import Ingredientes from './screens/Ingredientes'
+import Recetas from './screens/Recetas.tsx'
 
 const PESTANAS = [
   { id: 'ingredientes', label: '1. Ingredientes', lista: true },
-  { id: 'recetas', label: '2. Recetas', lista: false },
+  { id: 'recetas', label: '2. Recetas', lista: true },
   { id: 'precio', label: '3. Precio', lista: false },
 ] as const
 
@@ -41,6 +42,7 @@ export default function App() {
 
       <main className="mx-auto max-w-2xl px-5 py-6">
         {activa === 'ingredientes' && <Ingredientes />}
+        {activa === 'recetas' && <Recetas />}
       </main>
     </div>
   )
